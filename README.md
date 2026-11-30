@@ -36,3 +36,7 @@ If the device loses network connectivity while content is loading, the app shows
 - Full authentication
 - Firebase persistence
 - Production exercise videos
+
+## Troubleshooting
+
+If Expo Go displays a version compatibility error, check whether the Expo SDK used by the project is compatible with the installed version of Expo Go. The mobile application may update automatically while the project's dependencies remain unchanged. Update the project dependencies if necessary and restart the Expo development server.
